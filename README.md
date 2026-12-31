@@ -1,5 +1,8 @@
 # An epithelial–mesenchymal transition expression score and drug response across GDSC2 and PRISM cancer cell lines
 
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+
 How consistently does a more mesenchymal-like expression profile accompany lower drug sensitivity? This repository reproduces a retrospective analysis of public cancer cell-line screens. It contains code and numerical checks. Underlying data remain with their providers.
 
 ## Findings
