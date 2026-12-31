@@ -71,6 +71,8 @@ Software license: Use of this software requires the author’s separate approval
 
 Author: Ishaanvi Goel
 
-Read the full preprint manuscript on Zenodo: 
+Read the full preprint manuscript on Zenodo: https://doi.org/10.5281/zenodo.25819497
 
-**DOI:** 
+**DOI:** doi.org/10.5281/zenodo.25819497 
+
+Thank you!
