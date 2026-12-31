@@ -1,0 +1,125 @@
+{
+  "summary": {
+    "mode": "scores",
+    "matched": 717,
+    "rows": 181742,
+    "coverage_chi2": 61.97416482305548,
+    "coverage_p": 3.487234064694248e-14,
+    "significant": 108,
+    "positive": 14,
+    "unadjusted": 175,
+    "alternative_min_q": 0.0814586213022867,
+    "agreement": 288,
+    "correlation": 0.9896862546290519,
+    "prism_counts": {
+      "HTS002_all": 4,
+      "HTS002_disjoint": 3,
+      "MTS010_all": 6,
+      "MTS010_disjoint": 4
+    }
+  },
+  "frames": {
+    "01_emt_scores_annotated.csv": [
+      [
+        "ModelID"
+      ],
+      [
+        "EMT_score",
+        "EMT_group",
+        "EMT_score_median"
+      ],
+      "e1b205d66087533fd2788ee2fdec348b1cf254de7fa03693e6522cb2f0b643f4"
+    ],
+    "01_marker_correlations.csv": [
+      [
+        "gene"
+      ],
+      [
+        "spearman_rho_vs_EMT"
+      ],
+      "91c8dc399246059a3af5e11c0757c7a7775f94753f4c78cc48b7681181dabbb2"
+    ],
+    "04_merged_model_drug_responses.csv": [
+      [
+        "ModelID",
+        "DRUG_ID"
+      ],
+      [
+        "Z_SCORE"
+      ],
+      "18fb55e675b5f9ac898ff3a1b3ec0dd5f8233739a0daf1fd9a75f6036ce61f54"
+    ],
+    "05_unadjusted_per_drug.csv": [
+      [
+        "DRUG_ID"
+      ],
+      [
+        "mean_difference_high_minus_low",
+        "p_two_sided",
+        "FDR_two_sided"
+      ],
+      "74d84e881f0ce0c527736133ddcb6ab96b8d6683e6de63725da99b5e9dd015ad"
+    ],
+    "06_lineage_adjusted_per_drug.csv": [
+      [
+        "DRUG_ID"
+      ],
+      [
+        "n_used",
+        "EMT_beta",
+        "CI_low",
+        "CI_high",
+        "p_value",
+        "FDR"
+      ],
+      "fdf89c088168d9e058c00233d09b3348877fbb303db5306805716f48c9473c19"
+    ],
+    "08_alternative_sensitivity_exploratory.csv": [
+      [
+        "DRUG_ID"
+      ],
+      [
+        "adjusted_difference_resistant_minus_other",
+        "FDR"
+      ],
+      "be2a2c1513970c3f54d9f484690732eb0a855de20cc0add75d2f357f22435519"
+    ],
+    "09_EMT_score_robustness.csv": [
+      [
+        "DRUG_ID"
+      ],
+      [
+        "median_score_beta",
+        "median_score_FDR"
+      ],
+      "0cbe646355b10689bb9a310d3040ce5ef026afc83db61c55a450bc0b01ad48a9"
+    ],
+    "07_pathway_descriptive_summary.csv": [
+      [
+        "PATHWAY_NAME"
+      ],
+      [
+        "n_compounds",
+        "median_EMT_beta"
+      ],
+      "b05cfa6a599a02cb68170a518ace102cd189110aa5094c5c6eec5830cc537ee9"
+    ],
+    "prism.csv": [
+      [
+        "screen",
+        "subset",
+        "drug"
+      ],
+      [
+        "beta",
+        "low",
+        "high",
+        "p",
+        "q",
+        "n",
+        "shared_patients"
+      ],
+      "81f938796dd93181b907cc06df18a1fbc9427cb26a44cc4948336264dacdaaa4"
+    ]
+  }
+}

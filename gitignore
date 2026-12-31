@@ -1,0 +1,15 @@
+data/
+release_runs/
+results/
+EMT_2026_reanalysis/
+*.csv
+*.xlsx
+*.zip
+*.log
+*.env
+.env*
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store

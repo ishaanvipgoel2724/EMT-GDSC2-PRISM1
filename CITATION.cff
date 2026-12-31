@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "An epithelial–mesenchymal transition expression score and drug response across GDSC2 and PRISM cancer cell lines"
+authors:
+  - family-names: Goel
+    given-names: Ishaanvi
+version: 1.0.0
+type: software
