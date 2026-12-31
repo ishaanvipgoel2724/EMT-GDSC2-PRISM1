@@ -4,5 +4,7 @@ title: "An epithelial–mesenchymal transition expression score and drug respons
 authors:
   - family-names: Goel
     given-names: Ishaanvi
+repository-code: "https://github.com/ishaanvipgoel2724/EMT-GDSC2-PRISM1/edit/main/CITATION.cff"
+url: "https://github.com"
 version: 1.0.0
 type: software
