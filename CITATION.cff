@@ -8,3 +8,15 @@ repository-code: "https://github.com/ishaanvipgoel2724/EMT-GDSC2-PRISM1/edit/mai
 url: "https://github.com"
 version: 1.0.0
 type: software
+
+
+preferred-citation:
+  type: generic
+  status: preprint
+  title: "An epithelial–mesenchymal transition expression score and drug response across GDSC2 and PRISM cancer cell lines"
+  authors:
+    - family-names: Goel
+      given-names: Ishaanvi
+  year: 2026
+  doi: "10.5281/zenodo.25819497"
+  url: "https://doi.org/10.5281/zenodo.25819497"
